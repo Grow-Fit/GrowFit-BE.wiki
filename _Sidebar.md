@@ -4,7 +4,7 @@
   - [Project Convention](https://github.com/Grow-Fit/GrowFit-BE/wiki)
 - 📝 Specification
   - [Feature Specification](https://github.com/Grow-Fit/GrowFit-BE/wiki)
-  - [Rest API Message Protocol](hhttps://github.com/Grow-Fit/GrowFit-BE/wiki)
+  - [Rest API Message Protocol](https://github.com/Grow-Fit/GrowFit-BE/wiki)
   - [WebSocket Message Protocol](https://github.com/Grow-Fit/GrowFit-BE/wiki)
 - 🛠️ System Design
   - [Stack](https://github.com/Grow-Fit/GrowFit-BE/wiki)
