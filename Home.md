@@ -4,7 +4,7 @@ Welcome to the GrowFit-BE wiki!
 ## Table of Contents
 
 - 🔍 Overview
-  - [Service Introduce]()
+  - [Service Introduce](https://github.com/Grow-Fit/GrowFit-BE/wiki/Service-Introduce)
   - Project Convention
 - 📝 Specification
   - Feature Specification
