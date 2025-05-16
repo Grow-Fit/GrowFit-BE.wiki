@@ -1,6 +1,6 @@
 - [🏠 HOME](https://github.com/Grow-Fit/GrowFit-BE/wiki)
 - 🔍 Overview
-  - [Service Introduce](https://github.com/Grow-Fit/GrowFit-BE/wiki)
+  - [Service Introduce](https://github.com/Grow-Fit/GrowFit-BE/wiki/Service-Introduce)
   - [Project Convention](https://github.com/Grow-Fit/GrowFit-BE/wiki)
 - 📝 Specification
   - [Feature Specification](https://github.com/Grow-Fit/GrowFit-BE/wiki)
