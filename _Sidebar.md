@@ -1,7 +1,7 @@
 - [🏠 HOME](https://github.com/Grow-Fit/GrowFit-BE/wiki)
 - 🔍 Overview
   - [Service Introduce](https://github.com/Grow-Fit/GrowFit-BE/wiki/Service-Introduce)
-  - [Project Convention](https://github.com/Grow-Fit/GrowFit-BE/wiki)
+  - [Project Convention](https://github.com/Grow-Fit/GrowFit-BE/wiki/Project-Convention)
 - 📝 Specification
   - [Feature Specification](https://github.com/Grow-Fit/GrowFit-BE/wiki)
   - [Rest API Message Protocol](https://github.com/Grow-Fit/GrowFit-BE/wiki)
