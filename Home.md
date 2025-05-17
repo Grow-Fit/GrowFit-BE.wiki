@@ -5,7 +5,7 @@ Welcome to the GrowFit-BE wiki!
 
 - 🔍 Overview
   - [Service Introduce](https://github.com/Grow-Fit/GrowFit-BE/wiki/Service-Introduce)
-  - Project Convention
+  - [Project Convention](https://github.com/Grow-Fit/GrowFit-BE/wiki/Project-Convention)
 - 📝 Specification
   - Feature Specification
   - Rest API Message Protocol
