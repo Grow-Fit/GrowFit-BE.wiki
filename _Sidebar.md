@@ -3,7 +3,7 @@
   - [Service Introduce](https://github.com/Grow-Fit/GrowFit-BE/wiki/Service-Introduce)
   - [Project Convention](https://github.com/Grow-Fit/GrowFit-BE/wiki/Project-Convention)
 - 📝 Specification
-  - [Feature Specification](https://github.com/Grow-Fit/GrowFit-BE/wiki)
+  - [Feature Specification](https://github.com/Grow-Fit/GrowFit-BE/wiki/Feature-Specification)
   - [Rest API Message Protocol](https://github.com/Grow-Fit/GrowFit-BE/wiki)
   - [WebSocket Message Protocol](https://github.com/Grow-Fit/GrowFit-BE/wiki)
 - 🛠️ System Design
